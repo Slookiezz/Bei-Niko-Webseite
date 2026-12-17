@@ -40,6 +40,31 @@
   </div>
 </div>
 
+<!-- Feiertags-Banner (Ein/Aus: HOLIDAY_BANNER_ENABLED in script.js) -->
+<aside class="holiday-banner" id="holidayBanner" aria-labelledby="holidayTitle">
+  <button class="holiday-banner-close" onclick="closeHolidayBanner()" aria-label="Schließen">&times;</button>
+  <!-- Tannenbaum (Weihnachten) -->
+  <svg class="holiday-deco holiday-deco-tree" viewBox="0 0 32 40" aria-hidden="true">
+    <path d="M16 6 L23 16 H20 L27 25 H23 L30 34 H2 L9 25 H5 L12 16 H9 Z" fill="#4a5840"/>
+    <rect x="14" y="34" width="4" height="5" fill="#7a5535"/>
+    <path d="M16 0l1.4 3.1 3.4.3-2.6 2.2.8 3.3-3-1.8-3 1.8.8-3.3-2.6-2.2 3.4-.3z" fill="#9a7a2f"/>
+    <g fill="#c0533a"><circle cx="14" cy="15" r="1.6"/><circle cx="19" cy="22" r="1.6"/><circle cx="11" cy="26" r="1.6"/><circle cx="22" cy="31" r="1.6"/></g>
+  </svg>
+  <!-- Feuerwerk (Silvester) -->
+  <svg class="holiday-deco holiday-deco-spark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke-width="1.3" stroke-linecap="round">
+    <path d="M16 11V4M16 21v7M11 16H4M21 16h7M12.5 12.5l-4-4M19.5 19.5l4 4M19.5 12.5l4-4M12.5 19.5l-4 4" stroke="#9a7a2f"/>
+    <path d="M32 27v-3M32 33v3M29 30h-3M35 30h3" stroke="#8f4f2f"/>
+  </svg>
+  <h3 id="holidayTitle" data-i18n="holiday.title">Frohe Festtage</h3>
+  <p data-i18n="holiday.sub">Unsere Öffnungszeiten an den Feiertagen</p>
+  <dl>
+    <dt data-i18n="holiday.d24">Heiligabend, 24.12.</dt><dd class="is-closed" data-i18n="holiday.closed">Geschlossen</dd>
+    <dt data-i18n="holiday.d25">25. &amp; 26.12.</dt><dd>11:45 – 15:00<br>17:00 – 21:00</dd>
+    <dt data-i18n="holiday.d31">Silvester, 31.12.</dt><dd>17:00 – 22:00</dd>
+    <dt data-i18n="holiday.d01">Neujahr, 01.01.</dt><dd class="is-closed" data-i18n="holiday.closed">Geschlossen</dd>
+  </dl>
+</aside>
+
 <!-- Navigation -->
 <nav id="navbar">
   <a href="#" class="nav-brand">

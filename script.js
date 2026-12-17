@@ -88,7 +88,15 @@ var translations = {
     'maps.denied.text':  'Karte wurde abgelehnt.',
     'maps.reset':        'Erneut entscheiden',
 
-    'banner.title':  'Betriebsferien'
+    'banner.title':  'Betriebsferien',
+
+    'holiday.title':  'Frohe Festtage',
+    'holiday.sub':    'Unsere Öffnungszeiten an den Feiertagen',
+    'holiday.d24':    'Heiligabend, 24.12.',
+    'holiday.d25':    '25. & 26.12.',
+    'holiday.d31':    'Silvester, 31.12.',
+    'holiday.d01':    'Neujahr, 01.01.',
+    'holiday.closed': 'Geschlossen'
   },
 
   en: {
@@ -179,7 +187,15 @@ var translations = {
     'maps.denied.text':  'Map was declined.',
     'maps.reset':        'Change decision',
 
-    'banner.title':  'Summer Closure'
+    'banner.title':  'Summer Closure',
+
+    'holiday.title':  'Happy Holidays',
+    'holiday.sub':    'Our opening hours over the holidays',
+    'holiday.d24':    'Christmas Eve, Dec 24',
+    'holiday.d25':    'Dec 25 & 26',
+    'holiday.d31':    'New Year’s Eve, Dec 31',
+    'holiday.d01':    'New Year’s Day, Jan 1',
+    'holiday.closed': 'Closed'
   }
 };
 
@@ -332,6 +348,19 @@ function closeReopenBanner() {
 
 if (REOPEN_BANNER_ENABLED && !sessionStorage.getItem(REOPEN_BANNER_KEY)) {
   document.getElementById('reopenBanner').classList.add('active');
+}
+
+// ─── Feiertags-Banner ─────────────────────────────────────────────────────────
+var HOLIDAY_BANNER_ENABLED = true; // true = Banner aktiv, false = Banner deaktiviert
+var HOLIDAY_BANNER_KEY = 'holiday_banner_dismissed_2026_12';
+
+function closeHolidayBanner() {
+  document.getElementById('holidayBanner').classList.remove('active');
+  sessionStorage.setItem(HOLIDAY_BANNER_KEY, 'true');
+}
+
+if (HOLIDAY_BANNER_ENABLED && !sessionStorage.getItem(HOLIDAY_BANNER_KEY)) {
+  document.getElementById('holidayBanner').classList.add('active');
 }
 
 // ─── Navbar scroll ────────────────────────────────────────────────────────────

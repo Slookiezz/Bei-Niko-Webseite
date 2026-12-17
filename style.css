@@ -1767,3 +1767,86 @@
     .reopen-banner-text { font-size: 0.88rem; }
     .reopen-banner-en { font-size: 0.76rem; }
   }
+
+  /* ===== FEIERTAGS-BANNER ===== */
+  .holiday-banner {
+    display: none;
+    position: fixed;
+    left: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 90; /* unter mobilem Menü und Impressum/Datenschutz */
+    width: 320px;
+    max-height: calc(100vh - 6rem);
+    overflow-y: auto;
+    background: #e4d8c0; /* warmer Sandton */
+    color: var(--navy);
+    border-radius: 6px;
+    box-shadow: 0 10px 36px rgba(0,0,0,0.3);
+    padding: 1.2rem 1.35rem 1.1rem;
+    animation: bannerPop 0.5s ease 0.6s backwards;
+  }
+
+  .holiday-banner.active { display: block; }
+
+  .holiday-deco { position: absolute; pointer-events: none; }
+  .holiday-deco-tree { top: 10px; left: 16px; width: 30px; }
+  .holiday-deco-spark { top: 10px; right: 46px; width: 28px; }
+
+  .holiday-banner h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-style: italic;
+    color: #8f4f2f;
+    text-align: center;
+    margin: 0 1.8rem;
+  }
+
+  .holiday-banner p {
+    font-size: 0.8rem;
+    opacity: 0.75;
+    text-align: center;
+    margin-bottom: 0.7rem;
+  }
+
+  .holiday-banner dl {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    font-size: 0.85rem;
+    line-height: 1.5;
+  }
+
+  .holiday-banner dt,
+  .holiday-banner dd {
+    padding: 0.35rem 0;
+    border-top: 1px dotted rgba(26, 35, 50, 0.3);
+  }
+
+  .holiday-banner dd { text-align: right; padding-left: 0.75rem; white-space: nowrap; }
+  .holiday-banner dd.is-closed { color: #8f4f2f; font-weight: 600; }
+
+  .holiday-banner-close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    width: 30px;
+    height: 30px;
+    background: none;
+    border: none;
+    font-size: 1.3rem;
+    color: var(--navy);
+    cursor: pointer;
+  }
+
+  .holiday-banner-close:hover {
+    color: #8f4f2f;
+  }
+
+  @media (max-width: 768px) {
+    .holiday-banner {
+      left: 0.75rem;
+      right: 0.75rem;
+      bottom: 0.9rem;
+      width: auto;
+      padding: 0.9rem 1rem;
+    }
+  }
