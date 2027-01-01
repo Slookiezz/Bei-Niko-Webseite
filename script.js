@@ -351,7 +351,7 @@ if (REOPEN_BANNER_ENABLED && !sessionStorage.getItem(REOPEN_BANNER_KEY)) {
 }
 
 // ─── Feiertags-Banner ─────────────────────────────────────────────────────────
-var HOLIDAY_BANNER_ENABLED = true; // true = Banner aktiv, false = Banner deaktiviert
+var HOLIDAY_BANNER_ENABLED = false; // true = Banner aktiv, false = Banner deaktiviert
 var HOLIDAY_BANNER_KEY = 'holiday_banner_dismissed_2026_12';
 
 function closeHolidayBanner() {
